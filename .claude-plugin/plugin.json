@@ -1,0 +1,8 @@
+{
+  "name": "slothering",
+  "description": "Takes a project from idea to finished with little supervision: short interview, one plan, one OK, then build, check and fix.",
+  "author": { "name": "ZiadACM", "url": "https://github.com/ZiadACM" },
+  "homepage": "https://github.com/ZiadACM/slothering",
+  "repository": "https://github.com/ZiadACM/slothering",
+  "license": "MIT"
+}

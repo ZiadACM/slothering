@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "deny": ["Read(//etc/todos/**)", "Edit(//etc/todos/**)"],
+    "ask": ["Bash(git push *)", "Bash(npm install *)", "Bash(npm i *)"]
+  }
+}

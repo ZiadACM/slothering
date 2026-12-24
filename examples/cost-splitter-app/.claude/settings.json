@@ -1,0 +1,25 @@
+{
+  "enabledPlugins": {
+    "taste-skill@taste-skill": true,
+    "mattpocock-skills@claude-plugins-official": true
+  },
+  "permissions": {
+    "deny": [
+      "Bash(git push *)",
+      "Read(.env)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.slothering/stop-check.sh\"",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

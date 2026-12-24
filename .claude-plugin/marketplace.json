@@ -1,0 +1,12 @@
+{
+  "name": "slothering",
+  "description": "Slothering: one short interview, one OK, then Claude finishes the project and checks its own work.",
+  "owner": { "name": "ZiadACM", "url": "https://github.com/ZiadACM" },
+  "plugins": [
+    {
+      "name": "slothering",
+      "source": "./",
+      "description": "Takes a project from idea to finished with little supervision: short interview, one plan, one OK, then build, check and fix."
+    }
+  ]
+}

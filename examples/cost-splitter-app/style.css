@@ -1,0 +1,48 @@
+:root {
+  --page: #0f4a3c;
+  --page-text: #f1f7ee;
+  --sheet: #f1f7ee;
+  --ink: #12312a;
+  --quiet: #47645b;
+  --line: #bfd2c4;
+  --button: #ff7a59;
+  --button-text: #2b0d05;
+  --warn: #a3260b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.45 Figtree, system-ui, sans-serif; }
+main { max-width: 34rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; display: grid; gap: 1rem; }
+h1, h2, p, ul, fieldset { margin: 0; padding: 0; border: 0; }
+ul { list-style: none; }
+h2 { font-size: 1.3rem; font-weight: 650; }
+.answer { color: var(--page-text); padding: .75rem .25rem 1rem; display: grid; gap: .5rem; }
+.answer h1 { font-size: 1.0625rem; font-weight: 500; }
+.say, .level { font-size: clamp(1.7rem, 7.5vw, 2.5rem); font-weight: 750; line-height: 1.12; overflow-wrap: anywhere; }
+.debts { display: grid; gap: 1.1rem; }
+.sheet { background: var(--sheet); border-radius: 1.1rem; padding: 1.25rem; display: grid; gap: 1rem; }
+.sheet h1 { font-size: 1.9rem; font-weight: 750; line-height: 1.12; }
+form { display: grid; gap: 1rem; }
+.field { display: grid; gap: .3rem; font-weight: 600; min-width: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+input:not([type=checkbox]):not([type=file]), select { width: 100%; min-height: 2.9rem; padding: .5rem .75rem; font: inherit; font-weight: 450; color: inherit; background: #fff; border: 1.5px solid var(--quiet); border-radius: .6rem; }
+::placeholder { color: #5f776f; opacity: 1; }
+fieldset { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; min-width: 0; }
+legend { font-weight: 600; }
+.tick { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; overflow-wrap: anywhere; }
+.tick input { width: 1.35rem; height: 1.35rem; accent-color: var(--page); }
+button { font: inherit; font-weight: 650; min-height: 2.75rem; padding: .5rem 1rem; border-radius: .6rem; border: 1.5px solid currentColor; background: none; color: inherit; cursor: pointer; }
+.main { background: var(--button); color: var(--button-text); border-color: transparent; min-height: 3.1rem; font-size: 1.125rem; }
+:focus-visible { outline: 3px solid var(--button); outline-offset: 2px; }
+.alert { color: var(--warn); font-weight: 600; }
+.costs li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem 1rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+.costs li > div:first-child { flex: 1 1 9rem; min-width: 0; overflow-wrap: anywhere; }
+.what { font-weight: 650; }
+.who { color: var(--quiet); font-size: .95rem; }
+.amount { font-weight: 650; font-variant-numeric: tabular-nums; }
+.debts li { display: grid; gap: .5rem; justify-items: start; }
+.quiet { border-color: transparent; padding-inline: .5rem; color: var(--quiet); font-weight: 500; text-decoration: underline; }
+.undo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.copies { display: flex; flex-wrap: wrap; gap: .5rem; }
+.button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .5rem 1rem; border-radius: .6rem; border: 1.5px solid currentColor; font-weight: 650; cursor: pointer; position: relative; }
+.button input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.button:focus-within { outline: 3px solid var(--button); outline-offset: 2px; }
