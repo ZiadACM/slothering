@@ -14,13 +14,22 @@ Slothering is a skill for [Claude Code](https://code.claude.com/docs/en/overview
 
 ## Install
 
-You need [Claude Code](https://code.claude.com/docs/en/overview) and git. Paste this line into your terminal:
+**Copy this, paste it into Claude Code, and let it do the rest:**
+
+```text
+Install this skill for me: https://github.com/ZiadACM/slothering
+```
+
+Claude may ask you to allow one `git` command, which downloads the skill. It tells you when it's ready.
+
+<details>
+<summary>I'd rather do it myself</summary>
+
+You need [Claude Code](https://code.claude.com/docs/en/overview) and git. Paste this line into your terminal, then start a new Claude Code session:
 
 ```bash
 git clone https://github.com/ZiadACM/slothering ~/.claude/skills/slothering
 ```
-
-Then start a new Claude Code session. That's all.
 
 To get the newest version later:
 
@@ -28,14 +37,23 @@ To get the newest version later:
 git -C ~/.claude/skills/slothering pull
 ```
 
-<details>
-<summary>Other ways to install</summary>
-
 **As a plugin.** In Claude Code in a terminal (version 2.1.337 or later), type `/plugin install ZiadACM/slothering`.
 
 **For Claude Code on the web.** Open [your plugins on claude.ai](https://claude.ai/customize/plugins), add `ZiadACM/slothering` as a marketplace, turn on Slothering, and start a new session.
 
 Both of these put the plugin's name in front, so you type `/slothering:slothering` instead of `/slothering`. Pick one way to install, not two.
+
+</details>
+
+<details>
+<summary>Notes for Claude, when someone asks you to install this</summary>
+
+1. If `~/.claude/skills/slothering` already exists, run `git -C ~/.claude/skills/slothering pull`. Otherwise run `git clone https://github.com/ZiadACM/slothering ~/.claude/skills/slothering`. Nothing else needs installing.
+2. Check that `~/.claude/skills/slothering/SKILL.md` is there.
+3. Tell the person it's ready: open Claude Code in an empty folder and type `/slothering` and their idea. If `/slothering` doesn't show up, they need to start a new session.
+4. If they already told you what they want to build, don't make them restart. Read that `SKILL.md` and follow it now, in the folder they want to use.
+
+In a cloud session, `~/.claude` disappears when the session ends. Say so, and point them to "For Claude Code on the web" above.
 
 </details>
 
