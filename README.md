@@ -1,8 +1,10 @@
-# Slothering
+<p align="center">
+  <img src="assets/sloth.svg" width="280" alt="A sloth in sunglasses on a couch, holding a phone with a green tick">
+</p>
 
-![A sloth in sunglasses lying on a couch while a computer ticks off a to-do list](assets/sloth.svg)
+<h1 align="center">Slothering</h1>
 
-### Say OK once. Go slothering.
+<p align="center"><b>Say OK once. Go slothering.</b></p>
 
 **You say what you want. You answer a few questions. You say OK once. Claude does the rest.**
 
